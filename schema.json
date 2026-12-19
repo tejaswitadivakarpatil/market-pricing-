@@ -1,0 +1,32 @@
+{
+  "listings": [
+    [
+      "listing_id",
+      "INTEGER"
+    ],
+    [
+      "host_id",
+      "INTEGER"
+    ],
+    [
+      "city",
+      "TEXT"
+    ],
+    [
+      "room_type",
+      "TEXT"
+    ],
+    [
+      "nightly_price",
+      "REAL"
+    ],
+    [
+      "available_days",
+      "INTEGER"
+    ],
+    [
+      "rating",
+      "REAL"
+    ]
+  ]
+}
